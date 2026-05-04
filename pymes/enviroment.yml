@@ -1,0 +1,14 @@
+name: dashboard
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - openpyxl
+  - pip:
+      - dash==2.14.2
+      - flask==2.2.5
+      - werkzeug==2.2.3
+      - plotly==5.18.0
+      - pandas

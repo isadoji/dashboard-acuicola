@@ -1,0 +1,7 @@
+dash==2.14.2
+flask==2.2.5
+werkzeug==2.2.3
+plotly==5.18.0
+pandas
+openpyxl
+gunicorn
